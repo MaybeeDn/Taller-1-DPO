@@ -1,0 +1,13 @@
+tipo:Extra:18000:599.6111111111111
+tipo:Corriente:14500:0.0
+tipo:Diesel:13000:899.6153846153846
+tipo:Plus:16000:0.0
+surtidor:Juan:Extra:0.0:Corriente:0.0:Diesel:0.0:Plus:0.0
+surtidor:Carlos:Extra:0.0:Corriente:0.0:Diesel:0.0:Plus:800.0
+surtidor:Maria:Extra:0.0:Corriente:1000.0:Diesel:0.38461538461538464:Plus:0.0
+surtidor:Carlos:Extra:0.3888888888888889:Corriente:0.0:Diesel:0.0:Plus:0.0
+empleado:Ana:0
+empleado:Pedro:0
+empleado:Juan:0
+empleado:Maria:14505000
+empleado:Carlos:12807000
